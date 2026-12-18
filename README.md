@@ -36,3 +36,14 @@ Developer
 K. Shanmugavalli
 
 VirtualWorks – C++ Programming Internship
+
+Sample Game
+
+Guess a number between 1 and 100!
+Enter your guess: 50
+Too Low
+Enter your guess: 75
+Too High
+Enter your guess: 60
+Correct! You won!
+Attempts: 3
